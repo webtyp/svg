@@ -6,7 +6,7 @@ require (
 	webtyp.com/dom v0.13.41
 	webtyp.com/fmt v1.0.3
 	webtyp.com/html v0.0.36
-	webtyp.com/svg v0.3.55
+	webtyp.com/svg v0.3.56
 )
 
 require (
