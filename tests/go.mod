@@ -7,7 +7,7 @@ require (
 	webtyp.com/fmt v1.0.6
 	webtyp.com/html v0.0.42
 	webtyp.com/js v0.1.15
-	webtyp.com/svg v0.3.57
+	webtyp.com/svg v0.3.58
 )
 
 require (
@@ -16,9 +16,9 @@ require (
 	webtyp.com/context v0.0.25 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/json v0.5.40 // indirect
-	webtyp.com/lang v0.1.30 // indirect
+	webtyp.com/lang v0.1.31 // indirect
 	webtyp.com/model v0.2.34 // indirect
-	webtyp.com/time v0.7.1 // indirect
+	webtyp.com/time v0.7.2 // indirect
 )
 
 replace webtyp.com/svg => ../
