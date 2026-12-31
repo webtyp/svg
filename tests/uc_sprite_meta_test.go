@@ -4,9 +4,9 @@ package svg_test
 
 import (
 	"strings"
-	"syscall/js"
 	"testing"
 
+	"webtyp.com/js"
 	"webtyp.com/svg"
 )
 
